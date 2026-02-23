@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    margin-left: 50px;
+    font-family: 'PT Sans', sans-serif;
+    background-size: cover;
+}
+
+.error {
+    display: block;
+    margin: 10px;
+    padding: 7px;
+    background-color: #c99e9c;
+    color: #ffffff;
+    width: 904px;
+    font-size: 14px;
+	text-align: center;
+	font-size: 16px;
+}
+
+#success {
+    display: block;
+    margin: 10px;
+    padding: 7px;
+    background-color: #30db55;
+    color: #ffffff;
+    width: 904px;
+	text-align: center;
+	font-size: 16px;
+}
